@@ -172,8 +172,3 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=lord-999999&show_icons=true&count_private=true&hide_border=true&theme=radical" alt="GitHub Stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=lord-999999&theme=radical" alt="Streak Stats" />
-</div>
